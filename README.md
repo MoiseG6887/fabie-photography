@@ -3,7 +3,8 @@
 Site vitrine de Fabie Photography (Trois-Rivières) : services et tarifs, galerie, équipe, horaires et formulaire de demande de réservation (sans paiement).
 
 - `index.html` : tout le site (une seule page).
-- `netlify.toml` : réglages d'hébergement Netlify et en-têtes de sécurité.
+- `CNAME` : nom de domaine du site (fabie-photography.ca), géré chez Namecheap.
+- `netlify.toml` : réglages pour Netlify (non utilisés par GitHub Pages).
 
 Les demandes de réservation sont envoyées à photographyfabie@gmail.com via FormSubmit. À la première demande, confirmer l'adresse avec le lien reçu par courriel.
 
